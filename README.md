@@ -53,7 +53,7 @@ I enjoy building technical projects where performance, architecture, and code qu
 
 ## 🚀 Projects I’m Proud Of
 
-- **2D Physics Simulator** — C++, SFML, CUDA  
+- [**2D Physics Simulator**](https://github.com/LolaCPP/CAP-Proyecto/tree/main) — C++, SFML, CUDA  
   A real-time physics simulation focused on Verlet integration, collision detection, CPU/GPU architecture, and performance comparison.
 
 - **OpenGL Graphics Engine** — C++, OpenGL  
