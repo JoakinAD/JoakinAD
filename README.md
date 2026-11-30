@@ -2,22 +2,28 @@
 
 ## 💻 About Me
 
-Hi! I'm **Joaquín Abad Díaz**, a Computer Engineering student interested in **C++ software development**, **game technology**, **graphics programming**, and **high-performance systems**.
+Hi! I'm **Joaquín Abad Díaz**, a Computer Engineering student focusing on **Agentic DevOps**: exploring how AI agents, automation, and software engineering practices can improve development workflows and infrastructure operations.
 
-I enjoy building technical projects where performance, architecture, and code quality matter. Lately, I’ve been focusing on real-time simulations, C++ development, GPU programming, and tools that help turn ideas into interactive systems.
+I’m interested in building reliable, maintainable systems and learning how to integrate AI-assisted workflows into the software development lifecycle. My background also includes **C++ software development**, **game technology**, **graphics programming**, and **high-performance systems**.
 
 ![SPANISH](https://img.shields.io/badge/Spanish-red?label=Native)
 ![ENGLISH](https://img.shields.io/badge/English-lightblue?label=C1)
 
----
-
 ## 🧠 Interests & Focus
 
-- 🎮 **Game Technology**: Engines, gameplay systems, tools, and interactive software  
-- ⚡ **High-Performance C++**: Optimization, profiling, and clean architecture  
-- 🖥️ **Graphics & Rendering**: OpenGL, shaders, real-time rendering concepts  
-- 🧪 **Simulation**: Physics, collision detection, and GPU acceleration  
-- 🐧 **Technical Environments**: Linux, build systems, scripting, and automation  
+### 🤖 Agentic DevOps & Automation
+
+- **AI Agents for Development and Operations**: Exploring agent-assisted workflows for software development, troubleshooting, and operational tasks
+- **DevOps & CI/CD**: Learning about automated builds, testing, deployment pipelines, and developer workflows
+- **Infrastructure & Containers**: Exploring Linux environments, Docker, and infrastructure automation
+- **Reliable Automation**: Interested in observability, human oversight, and safe integration of AI agents into engineering workflows
+
+### ⚙️ Software Engineering & Other Interests
+
+- **High-Performance C++**: Optimization, profiling, and clean architecture
+- **Game Technology**: Engines, gameplay systems, tools, and interactive software
+- **Graphics & Rendering**: OpenGL, shaders, and real-time rendering concepts
+- **Simulation**: Physics, collision detection, and GPU acceleration
 
 ---
 
@@ -31,6 +37,13 @@ I enjoy building technical projects where performance, architecture, and code qu
 ![C%23](https://img.shields.io/badge/-C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+### **DevOps, Tools & Environments**
+
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 ### **Game, Graphics & Simulation**
 
